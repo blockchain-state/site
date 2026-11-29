@@ -1,6 +1,6 @@
-> **Archived early version (2026-05).** The `01ehex/mathr.ch` repository deploys a Worker named `mathr` with the mathr.ch routes, and the pages
-> published since (spec, corrections) are not in this repository. The Worker name here was changed to `mathr-site-archive` so that a deploy from
-> this repository cannot overwrite the Worker named `mathr`.
+> **Note (2026-11).** This repository is connected to the Cloudflare Workers project `mathr` (see the Cloudflare build comment on PRs), and `01ehex/mathr.ch`
+> also names its Worker `mathr`. Which of the two repositories builds the production site is not documented; the pages published since (spec, corrections)
+> are in neither. Do not rename the Worker or change deploy settings until the production source is identified.
 
 # mathr.ch
 
