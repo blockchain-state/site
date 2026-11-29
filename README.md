@@ -1,3 +1,7 @@
+> **Archived early version (2026-05).** The `01ehex/mathr.ch` repository deploys a Worker named `mathr` with the mathr.ch routes, and the pages
+> published since (spec, corrections) are not in this repository. The Worker name here was changed to `mathr-site-archive` so that a deploy from
+> this repository cannot overwrite the Worker named `mathr`.
+
 # mathr.ch
 
 Threshold site for **Math.R** — a coordination layer built above the existing internet.

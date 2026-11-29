@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "mathr",
+  "name": "mathr-site-archive",
   "compatibility_date": "2026-05-25",
   "assets": {
     "directory": "./dist",
