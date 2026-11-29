@@ -1,3 +1,7 @@
+> **Note (2026-11).** This repository is connected to the Cloudflare Workers project `mathr` (see the Cloudflare build comment on PRs), and `01ehex/mathr.ch`
+> also names its Worker `mathr`. Which of the two repositories builds the production site is not documented; the pages published since (spec, corrections)
+> are in neither. Do not rename the Worker or change deploy settings until the production source is identified.
+
 # mathr.ch
 
 Threshold site for **Math.R** — a coordination layer built above the existing internet.
